@@ -1,0 +1,15 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+*.pt
+*.pth
+*.bin
+*.safetensors
+checkpoints/
+data/
+sample_images/
+tenders/
+.git/
