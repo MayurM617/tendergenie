@@ -1,0 +1,78 @@
+{
+  "model": "models/finetuned_cross_encoder",
+  "test_tenders": [
+    "GeM-Bidding-9912110",
+    "GeM-Bidding-10140195",
+    "GeM-Bidding-10137955"
+  ],
+  "metrics": {
+    "Recall@5": 0.8888888888888888,
+    "MRR@10": 0.7936507936507937,
+    "NDCG@10": 0.8439103156084721
+  },
+  "questions": [
+    {
+      "question_id": "T8-Q01",
+      "tender_id": "GeM-Bidding-10137955",
+      "question": "What are the payment periods for micro and small enterprises, medium enterprises, and non-MSME suppliers?",
+      "positive_chunk_id": "GeM-Bidding-10137955_p7_c1",
+      "rank": 1
+    },
+    {
+      "question_id": "T8-Q02",
+      "tender_id": "GeM-Bidding-10137955",
+      "question": "What documents must bidders submit along with their offer for technical compliance?",
+      "positive_chunk_id": "GeM-Bidding-10137955_p7_c1",
+      "rank": 1
+    },
+    {
+      "question_id": "T8-Q03",
+      "tender_id": "GeM-Bidding-10137955",
+      "question": "What percentage of the contract value can be recovered as damages in case of breach of contract?",
+      "positive_chunk_id": "GeM-Bidding-10137955_p8_c2",
+      "rank": 1
+    },
+    {
+      "question_id": "T9-Q01",
+      "tender_id": "GeM-Bidding-9912110",
+      "question": "How much time does the seller have to complete service or defect rectification after being notified during the warranty period?",
+      "positive_chunk_id": "GeM-Bidding-9912110_p10_c2",
+      "rank": 2
+    },
+    {
+      "question_id": "T9-Q02",
+      "tender_id": "GeM-Bidding-9912110",
+      "question": "What penalty is charged for each week of delay in warranty service or rectification?",
+      "positive_chunk_id": "GeM-Bidding-9912110_p10_c2",
+      "rank": 2
+    },
+    {
+      "question_id": "T9-Q03",
+      "tender_id": "GeM-Bidding-9912110",
+      "question": "What documents are accepted as proof of past project experience?",
+      "positive_chunk_id": "GeM-Bidding-9912110_p10_c2",
+      "rank": 1
+    },
+    {
+      "question_id": "T10-Q01",
+      "tender_id": "GeM-Bidding-10140195",
+      "question": "What is the primary product category of the tender?",
+      "positive_chunk_id": "GeM-Bidding-10140195_p4_c2",
+      "rank": 1
+    },
+    {
+      "question_id": "T10-Q02",
+      "tender_id": "GeM-Bidding-10140195",
+      "question": "What is the delivery period and quantity specified for the Elbow Guard?",
+      "positive_chunk_id": "GeM-Bidding-10140195_p8_c1",
+      "rank": 1
+    },
+    {
+      "question_id": "T10-Q03",
+      "tender_id": "GeM-Bidding-10140195",
+      "question": "What is the minimum local content required for a supplier to qualify as a Class 1 Local Supplier?",
+      "positive_chunk_id": "GeM-Bidding-10140195_p8_c1",
+      "rank": 7
+    }
+  ]
+}

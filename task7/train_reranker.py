@@ -1,15 +1,15 @@
 import json
 from pathlib import Path
 
-from sentence_transformers import CrossEncoder, InputExample
-from torch.utils.data import DataLoader
+from sentence_transformers import CrossEncoder, InputExample # pyright: ignore[reportMissingImports]
+from torch.utils.data import DataLoader # pyright: ignore[reportMissingImports]
 
 
-BASE_MODEL = "cross-encoder/ms-marco-MiniLM-L-6-v2"
+BASE_MODEL = "BAAI/bge-reranker-base"
 BATCH_SIZE = 32
 EPOCHS = 3
 LEARNING_RATE = 2e-5
-MAX_LENGTH = 512
+MAX_LENGTH = 256
 
 
 def load_jsonl(path: Path) -> list[dict]:

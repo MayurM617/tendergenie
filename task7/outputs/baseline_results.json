@@ -1,0 +1,933 @@
+{
+  "model": "BAAI/bge-reranker-base",
+  "evaluation": {
+    "num_test_questions": 9,
+    "num_evaluated_questions": 9,
+    "candidate_strategy": "All chunks from the corresponding test tender"
+  },
+  "metrics": {
+    "Recall@5": 0.8888888888888888,
+    "MRR@10": 0.6825396825396826,
+    "NDCG@10": 0.7618947052910181
+  },
+  "questions": [
+    {
+      "question_id": "T8-Q01",
+      "tender_id": "GeM-Bidding-10137955",
+      "question": "What are the payment periods for micro and small enterprises, medium enterprises, and non-MSME suppliers?",
+      "positive_chunk_id": "GeM-Bidding-10137955_p7_c1",
+      "positive_rank": 1,
+      "num_candidates": 24,
+      "top_5": [
+        {
+          "rank": 1,
+          "chunk_id": "GeM-Bidding-10137955_p7_c1",
+          "score": 0.9851769208908081,
+          "is_positive": true
+        },
+        {
+          "rank": 2,
+          "chunk_id": "GeM-Bidding-10137955_p6_c1",
+          "score": 0.04907326027750969,
+          "is_positive": false
+        },
+        {
+          "rank": 3,
+          "chunk_id": "GeM-Bidding-10137955_p3_c2",
+          "score": 0.0037753526121377945,
+          "is_positive": false
+        },
+        {
+          "rank": 4,
+          "chunk_id": "GeM-Bidding-10137955_p4_c1",
+          "score": 0.0036964123137295246,
+          "is_positive": false
+        },
+        {
+          "rank": 5,
+          "chunk_id": "GeM-Bidding-10137955_p7_c2",
+          "score": 0.002639380982145667,
+          "is_positive": false
+        }
+      ],
+      "top_10": [
+        {
+          "rank": 1,
+          "chunk_id": "GeM-Bidding-10137955_p7_c1",
+          "score": 0.9851769208908081,
+          "is_positive": true
+        },
+        {
+          "rank": 2,
+          "chunk_id": "GeM-Bidding-10137955_p6_c1",
+          "score": 0.04907326027750969,
+          "is_positive": false
+        },
+        {
+          "rank": 3,
+          "chunk_id": "GeM-Bidding-10137955_p3_c2",
+          "score": 0.0037753526121377945,
+          "is_positive": false
+        },
+        {
+          "rank": 4,
+          "chunk_id": "GeM-Bidding-10137955_p4_c1",
+          "score": 0.0036964123137295246,
+          "is_positive": false
+        },
+        {
+          "rank": 5,
+          "chunk_id": "GeM-Bidding-10137955_p7_c2",
+          "score": 0.002639380982145667,
+          "is_positive": false
+        },
+        {
+          "rank": 6,
+          "chunk_id": "GeM-Bidding-10137955_p7_c3",
+          "score": 0.0026233503594994545,
+          "is_positive": false
+        },
+        {
+          "rank": 7,
+          "chunk_id": "GeM-Bidding-10137955_p4_c2",
+          "score": 0.0020752823911607265,
+          "is_positive": false
+        },
+        {
+          "rank": 8,
+          "chunk_id": "GeM-Bidding-10137955_p8_c3",
+          "score": 0.0014931521145626903,
+          "is_positive": false
+        },
+        {
+          "rank": 9,
+          "chunk_id": "GeM-Bidding-10137955_p3_c1",
+          "score": 0.0007288705674000084,
+          "is_positive": false
+        },
+        {
+          "rank": 10,
+          "chunk_id": "GeM-Bidding-10137955_p10_c1",
+          "score": 0.0004882034845650196,
+          "is_positive": false
+        }
+      ]
+    },
+    {
+      "question_id": "T8-Q02",
+      "tender_id": "GeM-Bidding-10137955",
+      "question": "What documents must bidders submit along with their offer for technical compliance?",
+      "positive_chunk_id": "GeM-Bidding-10137955_p7_c1",
+      "positive_rank": 1,
+      "num_candidates": 24,
+      "top_5": [
+        {
+          "rank": 1,
+          "chunk_id": "GeM-Bidding-10137955_p7_c1",
+          "score": 0.815252959728241,
+          "is_positive": true
+        },
+        {
+          "rank": 2,
+          "chunk_id": "GeM-Bidding-10137955_p6_c2",
+          "score": 0.5650580525398254,
+          "is_positive": false
+        },
+        {
+          "rank": 3,
+          "chunk_id": "GeM-Bidding-10137955_p7_c2",
+          "score": 0.33606553077697754,
+          "is_positive": false
+        },
+        {
+          "rank": 4,
+          "chunk_id": "GeM-Bidding-10137955_p6_c1",
+          "score": 0.23834650218486786,
+          "is_positive": false
+        },
+        {
+          "rank": 5,
+          "chunk_id": "GeM-Bidding-10137955_p1_c2",
+          "score": 0.20369650423526764,
+          "is_positive": false
+        }
+      ],
+      "top_10": [
+        {
+          "rank": 1,
+          "chunk_id": "GeM-Bidding-10137955_p7_c1",
+          "score": 0.815252959728241,
+          "is_positive": true
+        },
+        {
+          "rank": 2,
+          "chunk_id": "GeM-Bidding-10137955_p6_c2",
+          "score": 0.5650580525398254,
+          "is_positive": false
+        },
+        {
+          "rank": 3,
+          "chunk_id": "GeM-Bidding-10137955_p7_c2",
+          "score": 0.33606553077697754,
+          "is_positive": false
+        },
+        {
+          "rank": 4,
+          "chunk_id": "GeM-Bidding-10137955_p6_c1",
+          "score": 0.23834650218486786,
+          "is_positive": false
+        },
+        {
+          "rank": 5,
+          "chunk_id": "GeM-Bidding-10137955_p1_c2",
+          "score": 0.20369650423526764,
+          "is_positive": false
+        },
+        {
+          "rank": 6,
+          "chunk_id": "GeM-Bidding-10137955_p3_c2",
+          "score": 0.08212370425462723,
+          "is_positive": false
+        },
+        {
+          "rank": 7,
+          "chunk_id": "GeM-Bidding-10137955_p9_c1",
+          "score": 0.060723159462213516,
+          "is_positive": false
+        },
+        {
+          "rank": 8,
+          "chunk_id": "GeM-Bidding-10137955_p2_c1",
+          "score": 0.03256630897521973,
+          "is_positive": false
+        },
+        {
+          "rank": 9,
+          "chunk_id": "GeM-Bidding-10137955_p4_c2",
+          "score": 0.030033908784389496,
+          "is_positive": false
+        },
+        {
+          "rank": 10,
+          "chunk_id": "GeM-Bidding-10137955_p7_c3",
+          "score": 0.019859554246068,
+          "is_positive": false
+        }
+      ]
+    },
+    {
+      "question_id": "T8-Q03",
+      "tender_id": "GeM-Bidding-10137955",
+      "question": "What percentage of the contract value can be recovered as damages in case of breach of contract?",
+      "positive_chunk_id": "GeM-Bidding-10137955_p8_c2",
+      "positive_rank": 2,
+      "num_candidates": 24,
+      "top_5": [
+        {
+          "rank": 1,
+          "chunk_id": "GeM-Bidding-10137955_p8_c3",
+          "score": 0.970899224281311,
+          "is_positive": false
+        },
+        {
+          "rank": 2,
+          "chunk_id": "GeM-Bidding-10137955_p8_c2",
+          "score": 0.9648765921592712,
+          "is_positive": true
+        },
+        {
+          "rank": 3,
+          "chunk_id": "GeM-Bidding-10137955_p7_c3",
+          "score": 0.07262498140335083,
+          "is_positive": false
+        },
+        {
+          "rank": 4,
+          "chunk_id": "GeM-Bidding-10137955_p8_c1",
+          "score": 0.052729666233062744,
+          "is_positive": false
+        },
+        {
+          "rank": 5,
+          "chunk_id": "GeM-Bidding-10137955_p6_c1",
+          "score": 0.033360034227371216,
+          "is_positive": false
+        }
+      ],
+      "top_10": [
+        {
+          "rank": 1,
+          "chunk_id": "GeM-Bidding-10137955_p8_c3",
+          "score": 0.970899224281311,
+          "is_positive": false
+        },
+        {
+          "rank": 2,
+          "chunk_id": "GeM-Bidding-10137955_p8_c2",
+          "score": 0.9648765921592712,
+          "is_positive": true
+        },
+        {
+          "rank": 3,
+          "chunk_id": "GeM-Bidding-10137955_p7_c3",
+          "score": 0.07262498140335083,
+          "is_positive": false
+        },
+        {
+          "rank": 4,
+          "chunk_id": "GeM-Bidding-10137955_p8_c1",
+          "score": 0.052729666233062744,
+          "is_positive": false
+        },
+        {
+          "rank": 5,
+          "chunk_id": "GeM-Bidding-10137955_p6_c1",
+          "score": 0.033360034227371216,
+          "is_positive": false
+        },
+        {
+          "rank": 6,
+          "chunk_id": "GeM-Bidding-10137955_p4_c2",
+          "score": 0.012207366526126862,
+          "is_positive": false
+        },
+        {
+          "rank": 7,
+          "chunk_id": "GeM-Bidding-10137955_p5_c1",
+          "score": 0.009911718778312206,
+          "is_positive": false
+        },
+        {
+          "rank": 8,
+          "chunk_id": "GeM-Bidding-10137955_p5_c2",
+          "score": 0.007855621166527271,
+          "is_positive": false
+        },
+        {
+          "rank": 9,
+          "chunk_id": "GeM-Bidding-10137955_p10_c1",
+          "score": 0.006263945251703262,
+          "is_positive": false
+        },
+        {
+          "rank": 10,
+          "chunk_id": "GeM-Bidding-10137955_p7_c2",
+          "score": 0.005177121143788099,
+          "is_positive": false
+        }
+      ]
+    },
+    {
+      "question_id": "T9-Q01",
+      "tender_id": "GeM-Bidding-9912110",
+      "question": "How much time does the seller have to complete service or defect rectification after being notified during the warranty period?",
+      "positive_chunk_id": "GeM-Bidding-9912110_p10_c2",
+      "positive_rank": 2,
+      "num_candidates": 28,
+      "top_5": [
+        {
+          "rank": 1,
+          "chunk_id": "GeM-Bidding-9912110_p10_c1",
+          "score": 0.9987637996673584,
+          "is_positive": false
+        },
+        {
+          "rank": 2,
+          "chunk_id": "GeM-Bidding-9912110_p10_c2",
+          "score": 0.7441168427467346,
+          "is_positive": true
+        },
+        {
+          "rank": 3,
+          "chunk_id": "GeM-Bidding-9912110_p2_c1",
+          "score": 0.009175490587949753,
+          "is_positive": false
+        },
+        {
+          "rank": 4,
+          "chunk_id": "GeM-Bidding-9912110_p9_c1",
+          "score": 0.003584322752431035,
+          "is_positive": false
+        },
+        {
+          "rank": 5,
+          "chunk_id": "GeM-Bidding-9912110_p12_c2",
+          "score": 0.0018964308546856046,
+          "is_positive": false
+        }
+      ],
+      "top_10": [
+        {
+          "rank": 1,
+          "chunk_id": "GeM-Bidding-9912110_p10_c1",
+          "score": 0.9987637996673584,
+          "is_positive": false
+        },
+        {
+          "rank": 2,
+          "chunk_id": "GeM-Bidding-9912110_p10_c2",
+          "score": 0.7441168427467346,
+          "is_positive": true
+        },
+        {
+          "rank": 3,
+          "chunk_id": "GeM-Bidding-9912110_p2_c1",
+          "score": 0.009175490587949753,
+          "is_positive": false
+        },
+        {
+          "rank": 4,
+          "chunk_id": "GeM-Bidding-9912110_p9_c1",
+          "score": 0.003584322752431035,
+          "is_positive": false
+        },
+        {
+          "rank": 5,
+          "chunk_id": "GeM-Bidding-9912110_p12_c2",
+          "score": 0.0018964308546856046,
+          "is_positive": false
+        },
+        {
+          "rank": 6,
+          "chunk_id": "GeM-Bidding-9912110_p8_c1",
+          "score": 0.0018897770205512643,
+          "is_positive": false
+        },
+        {
+          "rank": 7,
+          "chunk_id": "GeM-Bidding-9912110_p6_c2",
+          "score": 0.0013376341667026281,
+          "is_positive": false
+        },
+        {
+          "rank": 8,
+          "chunk_id": "GeM-Bidding-9912110_p8_c2",
+          "score": 0.0013169057201594114,
+          "is_positive": false
+        },
+        {
+          "rank": 9,
+          "chunk_id": "GeM-Bidding-9912110_p9_c2",
+          "score": 0.001279051648452878,
+          "is_positive": false
+        },
+        {
+          "rank": 10,
+          "chunk_id": "GeM-Bidding-9912110_p9_c3",
+          "score": 0.0007059963536448777,
+          "is_positive": false
+        }
+      ]
+    },
+    {
+      "question_id": "T9-Q02",
+      "tender_id": "GeM-Bidding-9912110",
+      "question": "What penalty is charged for each week of delay in warranty service or rectification?",
+      "positive_chunk_id": "GeM-Bidding-9912110_p10_c2",
+      "positive_rank": 2,
+      "num_candidates": 28,
+      "top_5": [
+        {
+          "rank": 1,
+          "chunk_id": "GeM-Bidding-9912110_p10_c1",
+          "score": 0.9939702749252319,
+          "is_positive": false
+        },
+        {
+          "rank": 2,
+          "chunk_id": "GeM-Bidding-9912110_p10_c2",
+          "score": 0.9816293716430664,
+          "is_positive": true
+        },
+        {
+          "rank": 3,
+          "chunk_id": "GeM-Bidding-9912110_p2_c1",
+          "score": 0.0018070661462843418,
+          "is_positive": false
+        },
+        {
+          "rank": 4,
+          "chunk_id": "GeM-Bidding-9912110_p6_c2",
+          "score": 0.0014717745361849666,
+          "is_positive": false
+        },
+        {
+          "rank": 5,
+          "chunk_id": "GeM-Bidding-9912110_p8_c2",
+          "score": 0.0004262755101080984,
+          "is_positive": false
+        }
+      ],
+      "top_10": [
+        {
+          "rank": 1,
+          "chunk_id": "GeM-Bidding-9912110_p10_c1",
+          "score": 0.9939702749252319,
+          "is_positive": false
+        },
+        {
+          "rank": 2,
+          "chunk_id": "GeM-Bidding-9912110_p10_c2",
+          "score": 0.9816293716430664,
+          "is_positive": true
+        },
+        {
+          "rank": 3,
+          "chunk_id": "GeM-Bidding-9912110_p2_c1",
+          "score": 0.0018070661462843418,
+          "is_positive": false
+        },
+        {
+          "rank": 4,
+          "chunk_id": "GeM-Bidding-9912110_p6_c2",
+          "score": 0.0014717745361849666,
+          "is_positive": false
+        },
+        {
+          "rank": 5,
+          "chunk_id": "GeM-Bidding-9912110_p8_c2",
+          "score": 0.0004262755101080984,
+          "is_positive": false
+        },
+        {
+          "rank": 6,
+          "chunk_id": "GeM-Bidding-9912110_p8_c1",
+          "score": 0.00036201757029630244,
+          "is_positive": false
+        },
+        {
+          "rank": 7,
+          "chunk_id": "GeM-Bidding-9912110_p12_c2",
+          "score": 0.00016395047714468092,
+          "is_positive": false
+        },
+        {
+          "rank": 8,
+          "chunk_id": "GeM-Bidding-9912110_p6_c1",
+          "score": 0.00015270964649971575,
+          "is_positive": false
+        },
+        {
+          "rank": 9,
+          "chunk_id": "GeM-Bidding-9912110_p6_c3",
+          "score": 0.0001337256981059909,
+          "is_positive": false
+        },
+        {
+          "rank": 10,
+          "chunk_id": "GeM-Bidding-9912110_p9_c1",
+          "score": 4.7942998207872733e-05,
+          "is_positive": false
+        }
+      ]
+    },
+    {
+      "question_id": "T9-Q03",
+      "tender_id": "GeM-Bidding-9912110",
+      "question": "What documents are accepted as proof of past project experience?",
+      "positive_chunk_id": "GeM-Bidding-9912110_p10_c2",
+      "positive_rank": 1,
+      "num_candidates": 28,
+      "top_5": [
+        {
+          "rank": 1,
+          "chunk_id": "GeM-Bidding-9912110_p10_c2",
+          "score": 0.7008030414581299,
+          "is_positive": true
+        },
+        {
+          "rank": 2,
+          "chunk_id": "GeM-Bidding-9912110_p2_c1",
+          "score": 0.005396552849560976,
+          "is_positive": false
+        },
+        {
+          "rank": 3,
+          "chunk_id": "GeM-Bidding-9912110_p6_c2",
+          "score": 0.004300549626350403,
+          "is_positive": false
+        },
+        {
+          "rank": 4,
+          "chunk_id": "GeM-Bidding-9912110_p8_c1",
+          "score": 0.0011898453813046217,
+          "is_positive": false
+        },
+        {
+          "rank": 5,
+          "chunk_id": "GeM-Bidding-9912110_p10_c3",
+          "score": 0.0010327823692932725,
+          "is_positive": false
+        }
+      ],
+      "top_10": [
+        {
+          "rank": 1,
+          "chunk_id": "GeM-Bidding-9912110_p10_c2",
+          "score": 0.7008030414581299,
+          "is_positive": true
+        },
+        {
+          "rank": 2,
+          "chunk_id": "GeM-Bidding-9912110_p2_c1",
+          "score": 0.005396552849560976,
+          "is_positive": false
+        },
+        {
+          "rank": 3,
+          "chunk_id": "GeM-Bidding-9912110_p6_c2",
+          "score": 0.004300549626350403,
+          "is_positive": false
+        },
+        {
+          "rank": 4,
+          "chunk_id": "GeM-Bidding-9912110_p8_c1",
+          "score": 0.0011898453813046217,
+          "is_positive": false
+        },
+        {
+          "rank": 5,
+          "chunk_id": "GeM-Bidding-9912110_p10_c3",
+          "score": 0.0010327823692932725,
+          "is_positive": false
+        },
+        {
+          "rank": 6,
+          "chunk_id": "GeM-Bidding-9912110_p5_c1",
+          "score": 0.0009737529908306897,
+          "is_positive": false
+        },
+        {
+          "rank": 7,
+          "chunk_id": "GeM-Bidding-9912110_p10_c1",
+          "score": 0.00083234190242365,
+          "is_positive": false
+        },
+        {
+          "rank": 8,
+          "chunk_id": "GeM-Bidding-9912110_p4_c2",
+          "score": 0.0007650217739865184,
+          "is_positive": false
+        },
+        {
+          "rank": 9,
+          "chunk_id": "GeM-Bidding-9912110_p6_c1",
+          "score": 0.0005788349662907422,
+          "is_positive": false
+        },
+        {
+          "rank": 10,
+          "chunk_id": "GeM-Bidding-9912110_p5_c4",
+          "score": 0.00045108739868737757,
+          "is_positive": false
+        }
+      ]
+    },
+    {
+      "question_id": "T10-Q01",
+      "tender_id": "GeM-Bidding-10140195",
+      "question": "What is the primary product category of the tender?",
+      "positive_chunk_id": "GeM-Bidding-10140195_p4_c2",
+      "positive_rank": 2,
+      "num_candidates": 27,
+      "top_5": [
+        {
+          "rank": 1,
+          "chunk_id": "GeM-Bidding-10140195_p3_c1",
+          "score": 0.33448317646980286,
+          "is_positive": false
+        },
+        {
+          "rank": 2,
+          "chunk_id": "GeM-Bidding-10140195_p4_c2",
+          "score": 0.03882993012666702,
+          "is_positive": true
+        },
+        {
+          "rank": 3,
+          "chunk_id": "GeM-Bidding-10140195_p6_c3",
+          "score": 0.005375809967517853,
+          "is_positive": false
+        },
+        {
+          "rank": 4,
+          "chunk_id": "GeM-Bidding-10140195_p6_c2",
+          "score": 0.004653168376535177,
+          "is_positive": false
+        },
+        {
+          "rank": 5,
+          "chunk_id": "GeM-Bidding-10140195_p6_c1",
+          "score": 0.003405391238629818,
+          "is_positive": false
+        }
+      ],
+      "top_10": [
+        {
+          "rank": 1,
+          "chunk_id": "GeM-Bidding-10140195_p3_c1",
+          "score": 0.33448317646980286,
+          "is_positive": false
+        },
+        {
+          "rank": 2,
+          "chunk_id": "GeM-Bidding-10140195_p4_c2",
+          "score": 0.03882993012666702,
+          "is_positive": true
+        },
+        {
+          "rank": 3,
+          "chunk_id": "GeM-Bidding-10140195_p6_c3",
+          "score": 0.005375809967517853,
+          "is_positive": false
+        },
+        {
+          "rank": 4,
+          "chunk_id": "GeM-Bidding-10140195_p6_c2",
+          "score": 0.004653168376535177,
+          "is_positive": false
+        },
+        {
+          "rank": 5,
+          "chunk_id": "GeM-Bidding-10140195_p6_c1",
+          "score": 0.003405391238629818,
+          "is_positive": false
+        },
+        {
+          "rank": 6,
+          "chunk_id": "GeM-Bidding-10140195_p14_c1",
+          "score": 0.003251468064263463,
+          "is_positive": false
+        },
+        {
+          "rank": 7,
+          "chunk_id": "GeM-Bidding-10140195_p5_c2",
+          "score": 0.0027380886022001505,
+          "is_positive": false
+        },
+        {
+          "rank": 8,
+          "chunk_id": "GeM-Bidding-10140195_p14_c2",
+          "score": 0.0021895200479775667,
+          "is_positive": false
+        },
+        {
+          "rank": 9,
+          "chunk_id": "GeM-Bidding-10140195_p2_c1",
+          "score": 0.0010648637544363737,
+          "is_positive": false
+        },
+        {
+          "rank": 10,
+          "chunk_id": "GeM-Bidding-10140195_p13_c2",
+          "score": 0.000528465025126934,
+          "is_positive": false
+        }
+      ]
+    },
+    {
+      "question_id": "T10-Q02",
+      "tender_id": "GeM-Bidding-10140195",
+      "question": "What is the delivery period and quantity specified for the Elbow Guard?",
+      "positive_chunk_id": "GeM-Bidding-10140195_p8_c1",
+      "positive_rank": 1,
+      "num_candidates": 27,
+      "top_5": [
+        {
+          "rank": 1,
+          "chunk_id": "GeM-Bidding-10140195_p8_c1",
+          "score": 0.35060930252075195,
+          "is_positive": true
+        },
+        {
+          "rank": 2,
+          "chunk_id": "GeM-Bidding-10140195_p11_c1",
+          "score": 0.021811997517943382,
+          "is_positive": false
+        },
+        {
+          "rank": 3,
+          "chunk_id": "GeM-Bidding-10140195_p12_c1",
+          "score": 0.01910134218633175,
+          "is_positive": false
+        },
+        {
+          "rank": 4,
+          "chunk_id": "GeM-Bidding-10140195_p9_c1",
+          "score": 0.017219165340065956,
+          "is_positive": false
+        },
+        {
+          "rank": 5,
+          "chunk_id": "GeM-Bidding-10140195_p10_c1",
+          "score": 0.015100211836397648,
+          "is_positive": false
+        }
+      ],
+      "top_10": [
+        {
+          "rank": 1,
+          "chunk_id": "GeM-Bidding-10140195_p8_c1",
+          "score": 0.35060930252075195,
+          "is_positive": true
+        },
+        {
+          "rank": 2,
+          "chunk_id": "GeM-Bidding-10140195_p11_c1",
+          "score": 0.021811997517943382,
+          "is_positive": false
+        },
+        {
+          "rank": 3,
+          "chunk_id": "GeM-Bidding-10140195_p12_c1",
+          "score": 0.01910134218633175,
+          "is_positive": false
+        },
+        {
+          "rank": 4,
+          "chunk_id": "GeM-Bidding-10140195_p9_c1",
+          "score": 0.017219165340065956,
+          "is_positive": false
+        },
+        {
+          "rank": 5,
+          "chunk_id": "GeM-Bidding-10140195_p10_c1",
+          "score": 0.015100211836397648,
+          "is_positive": false
+        },
+        {
+          "rank": 6,
+          "chunk_id": "GeM-Bidding-10140195_p6_c4",
+          "score": 0.014860863797366619,
+          "is_positive": false
+        },
+        {
+          "rank": 7,
+          "chunk_id": "GeM-Bidding-10140195_p13_c1",
+          "score": 0.008116887882351875,
+          "is_positive": false
+        },
+        {
+          "rank": 8,
+          "chunk_id": "GeM-Bidding-10140195_p1_c1",
+          "score": 0.004768806975334883,
+          "is_positive": false
+        },
+        {
+          "rank": 9,
+          "chunk_id": "GeM-Bidding-10140195_p7_c1",
+          "score": 0.0027691356372088194,
+          "is_positive": false
+        },
+        {
+          "rank": 10,
+          "chunk_id": "GeM-Bidding-10140195_p2_c1",
+          "score": 0.0006943230400793254,
+          "is_positive": false
+        }
+      ]
+    },
+    {
+      "question_id": "T10-Q03",
+      "tender_id": "GeM-Bidding-10140195",
+      "question": "What is the minimum local content required for a supplier to qualify as a Class 1 Local Supplier?",
+      "positive_chunk_id": "GeM-Bidding-10140195_p8_c1",
+      "positive_rank": 7,
+      "num_candidates": 27,
+      "top_5": [
+        {
+          "rank": 1,
+          "chunk_id": "GeM-Bidding-10140195_p9_c1",
+          "score": 0.9988358616828918,
+          "is_positive": false
+        },
+        {
+          "rank": 2,
+          "chunk_id": "GeM-Bidding-10140195_p10_c1",
+          "score": 0.9978343844413757,
+          "is_positive": false
+        },
+        {
+          "rank": 3,
+          "chunk_id": "GeM-Bidding-10140195_p11_c1",
+          "score": 0.9976660013198853,
+          "is_positive": false
+        },
+        {
+          "rank": 4,
+          "chunk_id": "GeM-Bidding-10140195_p6_c4",
+          "score": 0.997565507888794,
+          "is_positive": false
+        },
+        {
+          "rank": 5,
+          "chunk_id": "GeM-Bidding-10140195_p12_c1",
+          "score": 0.9967852830886841,
+          "is_positive": false
+        }
+      ],
+      "top_10": [
+        {
+          "rank": 1,
+          "chunk_id": "GeM-Bidding-10140195_p9_c1",
+          "score": 0.9988358616828918,
+          "is_positive": false
+        },
+        {
+          "rank": 2,
+          "chunk_id": "GeM-Bidding-10140195_p10_c1",
+          "score": 0.9978343844413757,
+          "is_positive": false
+        },
+        {
+          "rank": 3,
+          "chunk_id": "GeM-Bidding-10140195_p11_c1",
+          "score": 0.9976660013198853,
+          "is_positive": false
+        },
+        {
+          "rank": 4,
+          "chunk_id": "GeM-Bidding-10140195_p6_c4",
+          "score": 0.997565507888794,
+          "is_positive": false
+        },
+        {
+          "rank": 5,
+          "chunk_id": "GeM-Bidding-10140195_p12_c1",
+          "score": 0.9967852830886841,
+          "is_positive": false
+        },
+        {
+          "rank": 6,
+          "chunk_id": "GeM-Bidding-10140195_p7_c1",
+          "score": 0.9914146065711975,
+          "is_positive": false
+        },
+        {
+          "rank": 7,
+          "chunk_id": "GeM-Bidding-10140195_p8_c1",
+          "score": 0.9908774495124817,
+          "is_positive": true
+        },
+        {
+          "rank": 8,
+          "chunk_id": "GeM-Bidding-10140195_p6_c1",
+          "score": 0.9873449206352234,
+          "is_positive": false
+        },
+        {
+          "rank": 9,
+          "chunk_id": "GeM-Bidding-10140195_p6_c2",
+          "score": 0.002103799255564809,
+          "is_positive": false
+        },
+        {
+          "rank": 10,
+          "chunk_id": "GeM-Bidding-10140195_p5_c2",
+          "score": 0.0008400732185691595,
+          "is_positive": false
+        }
+      ]
+    }
+  ]
+}
