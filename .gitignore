@@ -8,6 +8,7 @@
 sample_pdfs/
 *.pdf
 
+models/
 
 data/
 checkpoints/
