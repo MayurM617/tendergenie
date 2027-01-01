@@ -101,11 +101,27 @@ def main() -> None:
     ft_model = PeftModel.from_pretrained(base_model, str(ADAPTER_DIR)).to(device)
     ft_res = run_eval(ft_model, tokenizer, test_rows, device)
 
-    print("\n| Field / Metric | Base | Post-LoRA | Delta |")
-    print("| --- | --- | --- | --- |")
-    for k in (*FIELDS, "all_4_fields_exact_match"):
-        b, a = base_res["metrics"][k], ft_res["metrics"][k]
-        print(f"| {k} | {b:.4f} | {a:.4f} | {a - b:+.4f} |")
+    keys = (*FIELDS, "all_4_fields_exact_match")
+    rows_tbl = [
+        [
+            k,
+            f"{base_res['metrics'][k]:.4f}",
+            f"{ft_res['metrics'][k]:.4f}",
+            f"{ft_res['metrics'][k] - base_res['metrics'][k]:+.4f}",
+        ]
+        for k in keys
+    ]
+    headers = ["Field / Metric", "Base", "Post-LoRA", "Delta"]
+    widths = [max(len(h), *(len(r[i]) for r in rows_tbl)) for i, h in enumerate(headers)]
+    sep = "+-" + "-+-".join("-" * w for w in widths) + "-+"
+    fmt = (
+        lambda r: "| "
+        + " | ".join(
+            v.ljust(w) if i == 0 else v.rjust(w) for i, (v, w) in enumerate(zip(r, widths))
+        )
+        + " |"
+    )
+    print("\n" + "\n".join([sep, fmt(headers), sep, *(fmt(r) for r in rows_tbl), sep]))
 
     EVAL_JSON.write_text(
         json.dumps({"base": base_res, "post_lora": ft_res}, indent=2, ensure_ascii=False),

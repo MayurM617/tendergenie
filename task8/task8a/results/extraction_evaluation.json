@@ -1,0 +1,125 @@
+{
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "test_file": "data/extraction_test.jsonl",
+  "num_examples": 2,
+  "base": {
+    "field_exact_match": {
+      "tender_number": 1.0,
+      "bid_end_date": 0.0,
+      "emd_amount": 0.0,
+      "organisation": 0.5
+    },
+    "overall_exact_match": 0.0,
+    "schema_valid_rate": 1.0
+  },
+  "lora": {
+    "field_exact_match": {
+      "tender_number": 0.0,
+      "bid_end_date": 0.0,
+      "emd_amount": 0.0,
+      "organisation": 0.0
+    },
+    "overall_exact_match": 0.0,
+    "schema_valid_rate": 0.0
+  },
+  "improvement": {
+    "field_exact_match": {
+      "tender_number": -1.0,
+      "bid_end_date": 0.0,
+      "emd_amount": 0.0,
+      "organisation": -0.5
+    },
+    "overall_exact_match": 0.0
+  },
+  "predictions": {
+    "base": [
+      {
+        "id": 1,
+        "model": "base",
+        "expected": {
+          "tender_number": "GEM/2026/B/8250030",
+          "bid_end_date": "16-11-2026 16:00:00",
+          "emd_amount": "Not Specified",
+          "organisation": "Bharat Heavy Electricals Limited (bhel)"
+        },
+        "prediction": {
+          "tender_number": "GEM/2026/B/8250030",
+          "bid_end_date": "2026-11-16T16:00:00Z",
+          "emd_amount": null,
+          "organisation": "Bharat Heavy Electricals Limited (bhel)"
+        },
+        "raw_output": "{\n  \"tender_number\": \"GEM/2026/B/8250030\",\n  \"bid_end_date\": \"2026-11-16T16:00:00Z\",\n  \"emd_amount\": null,\n  \"organisation\": \"Bharat Heavy Electricals Limited (bhel)\"\n}",
+        "field_correct": {
+          "tender_number": true,
+          "bid_end_date": false,
+          "emd_amount": false,
+          "organisation": true
+        }
+      },
+      {
+        "id": 2,
+        "model": "base",
+        "expected": {
+          "tender_number": "GEM/2026/B/8312690",
+          "bid_end_date": "05-12-2026 12:00:00",
+          "emd_amount": "Not Specified",
+          "organisation": "Indian Army"
+        },
+        "prediction": {
+          "tender_number": "GEM/2026/B/8312690",
+          "bid_end_date": "2026-12-12T12:00:00",
+          "emd_amount": null,
+          "organisation": {
+            "name": "Indian Army"
+          }
+        },
+        "raw_output": "{\n  \"tender_number\": \"GEM/2026/B/8312690\",\n  \"bid_end_date\": \"2026-12-12T12:00:00\",\n  \"emd_amount\": null,\n  \"organisation\": {\n    \"name\": \"Indian Army\"\n  }\n}",
+        "field_correct": {
+          "tender_number": true,
+          "bid_end_date": false,
+          "emd_amount": false,
+          "organisation": false
+        }
+      }
+    ],
+    "lora": [
+      {
+        "id": 1,
+        "model": "lora",
+        "expected": {
+          "tender_number": "GEM/2026/B/8250030",
+          "bid_end_date": "16-11-2026 16:00:00",
+          "emd_amount": "Not Specified",
+          "organisation": "Bharat Heavy Electricals Limited (bhel)"
+        },
+        "prediction": {},
+        "raw_output": "{\n  \"tender_number\": \"GEM/2026/B/8250030\",\n  \"bid_end_date\": \"16-11-2026 16:00:00\",\n  \"bid_opening_date_time\": \"17-11-2026 16:00:00\",\n  \"ministry_state_name\": \"Ministry Of Heavy Industries And Public Enterprises\",\n  \"department_name\": \"Department Of Heavy Industry\",\n  \"organisation_name\": \"Bharat Heavy Electricals Limited (bhel)\",\n  \"",
+        "field_correct": {
+          "tender_number": false,
+          "bid_end_date": false,
+          "emd_amount": false,
+          "organisation": false
+        }
+      },
+      {
+        "id": 2,
+        "model": "lora",
+        "expected": {
+          "tender_number": "GEM/2026/B/8312690",
+          "bid_end_date": "05-12-2026 12:00:00",
+          "emd_amount": "Not Specified",
+          "organisation": "Indian Army"
+        },
+        "prediction": {},
+        "raw_output": "{\n  \"tender_number\": \"GEM/2026/B/8312690\",\n  \"bid_end_date\": \"2026-12-05T12:00:00\",\n  \"bid_opening_date\": \"2026-12-06T12:00:00\",\n  \"ministry_state_name\": \"Ministry Of Defence\",\n  \"department_name\": \"Department Of Military Affairs\",\n  \"organisation_name\": \"Indian Army\",\n  \"item_category\": \"7 Watt White-LED Based Solar Street Lighting",
+        "field_correct": {
+          "tender_number": false,
+          "bid_end_date": false,
+          "emd_amount": false,
+          "organisation": false
+        }
+      }
+    ]
+  },
+  "seed": 42
+}

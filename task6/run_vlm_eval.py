@@ -9,7 +9,7 @@ from pathlib import Path
 from typing import Any
 
 import torch
-from PIL import Image
+from PIL import Image # pyright: ignore[reportMissingImports]
 from transformers import AutoModelForImageTextToText, AutoProcessor
 
 MODEL_ID = "HuggingFaceTB/SmolVLM-500M-Instruct"

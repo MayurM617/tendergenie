@@ -1,0 +1,14 @@
+{
+  "method": "LoRA",
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "trainable_parameters": 2162688,
+  "total_parameters": 496195456,
+  "trainable_percentage": 0.43585405183557346,
+  "peak_gpu_memory_gb": 7.099124908447266,
+  "training_time_seconds": 21.187035327999638,
+  "global_steps": 39,
+  "epochs": 3,
+  "time_per_step_seconds": 0.5432573161025548,
+  "validation_loss": 0.6298198699951172,
+  "seed": 42
+}

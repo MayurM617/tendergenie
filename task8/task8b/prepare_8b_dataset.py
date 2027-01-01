@@ -39,7 +39,7 @@ def main() -> None:
 
     records: list[dict[str, Any]] = []
     for i, r in enumerate(raw_rows, start=1):
-        out = r.get("output")
+        out = r.get("output") if isinstance(r.get("output"), dict) else r.get("target")
         if not isinstance(out, dict):
             continue  # Skip non-4-field rows like single-field SFT entries
 

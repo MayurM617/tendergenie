@@ -1,0 +1,15 @@
+{
+  "method": "QLoRA",
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "quantization": "4-bit NF4",
+  "trainable_parameters": 2162688,
+  "total_parameters": 317282176,
+  "trainable_percentage": 0.6816292132338376,
+  "peak_gpu_memory_gb": 4.627058506011963,
+  "training_time_seconds": 31.239470078000068,
+  "global_steps": 39,
+  "epochs": 3,
+  "time_per_step_seconds": 0.801012053282053,
+  "validation_loss": 0.6548888683319092,
+  "seed": 42
+}
